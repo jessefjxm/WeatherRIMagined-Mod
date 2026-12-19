@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- WrSmoothCompat: stable smooth ice sheet shader.
+       Same pipeline state as Weather Reimagined's WR_Ice flat sheet (transparent, queue 2400),
+       but its mask sampler and map-size uniform use plugin-owned names so the plugin's 4x smooth
+       mask is bound explicitly through the material (not through WR's global texture path). -->
+  <ShaderDef>
+    <defName>WrSmoothIce</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>WrSmoothIce.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>None</cullMode>
+      <renderQueue>2400</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+
+</Defs>
